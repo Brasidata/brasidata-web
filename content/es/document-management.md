@@ -10,7 +10,7 @@ hide:
 <p class="bd-lead">Inventaría, identifica, clasifica y organiza planos, PDFs, hojas de cálculo y otros documentos técnicos sin sustituir todo tu entorno de trabajo.</p>
 
 <a href="#pricing" class="md-button md-button--primary" data-umami-event="doc-options-es">Ver formas de trabajar</a>
-<a href="contact.md" class="md-button" data-umami-event="doc-contact-es">Hable con nosotros</a>
+<a href="../contact/" class="md-button" data-umami-event="doc-contact-es">Hable con nosotros</a>
 
 </div>
 
@@ -63,7 +63,7 @@ Brasidata trabaja sobre la documentación que la ingeniería ya produce. El obje
       <li>Sin necesidad de enviar archivos a Brasidata</li>
       <li>Código abierto bajo Apache 2.0</li>
     </ul>
-    <div class="bd-pricing__cta"><a href="infobim.md" class="md-button md-button--primary" data-umami-event="doc-diy-infobim-es">Conocer InfoBIM</a></div>
+    <div class="bd-pricing__cta"><a href="../infobim/" class="md-button md-button--primary" data-umami-event="doc-diy-infobim-es">Conocer InfoBIM</a></div>
   </li>
 
   <li class="bd-pricing__card--featured">
@@ -75,7 +75,7 @@ Brasidata trabaja sobre la documentación que la ingeniería ya produce. El obje
       <li>Procesamiento bajo demanda</li>
       <li>Tú sigues validando el resultado</li>
     </ul>
-    <div class="bd-pricing__cta"><a href="contact.md" class="md-button md-button--primary" data-umami-event="doc-online-ai-es">Quiero usarlo online</a></div>
+    <div class="bd-pricing__cta"><a href="../contact/" class="md-button md-button--primary" data-umami-event="doc-online-ai-es">Quiero usarlo online</a></div>
   </li>
 
   <li>
@@ -87,7 +87,7 @@ Brasidata trabaja sobre la documentación que la ingeniería ya produce. El obje
       <li>Definición conjunta de clasificación y metadatos</li>
       <li>Revisión técnica y soporte de Brasidata</li>
     </ul>
-    <div class="bd-pricing__cta"><a href="contact.md" class="md-button md-button--primary" data-umami-event="doc-together-es">Hacerlo juntos</a></div>
+    <div class="bd-pricing__cta"><a href="../contact/" class="md-button md-button--primary" data-umami-event="doc-together-es">Hacerlo juntos</a></div>
   </li>
 
   <li>
@@ -99,7 +99,7 @@ Brasidata trabaja sobre la documentación que la ingeniería ya produce. El obje
       <li>Clasificación, registro y revisión</li>
       <li>Entrega adaptada al proceso y sistemas del cliente</li>
     </ul>
-    <div class="bd-pricing__cta"><a href="contact.md" class="md-button md-button--primary" data-umami-event="doc-managed-es">Solicitar propuesta</a></div>
+    <div class="bd-pricing__cta"><a href="../contact/" class="md-button md-button--primary" data-umami-event="doc-managed-es">Solicitar propuesta</a></div>
   </li>
 </ul>
 </div>
@@ -118,7 +118,7 @@ Brasidata puede trabajar con el acervo donde ya está y entregar resultados comp
 
 ## Empieza con el nivel de participación que tenga sentido.
 
-<a href="infobim.md" class="md-button md-button--primary" data-umami-event="doc-bottom-infobim-es">Empezar con InfoBIM</a>
-<a href="contact.md" class="md-button" data-umami-event="doc-bottom-contact-es">Hablar sobre el acervo</a>
+<a href="../infobim/" class="md-button md-button--primary" data-umami-event="doc-bottom-infobim-es">Empezar con InfoBIM</a>
+<a href="../contact/" class="md-button" data-umami-event="doc-bottom-contact-es">Hablar sobre el acervo</a>
 
 </div>

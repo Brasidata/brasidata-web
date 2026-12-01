@@ -4,11 +4,11 @@
   {% set current_path = (page.url | d("", true)).lstrip("/") %}
   {% set site_root = config.site_url.rstrip("/") %}
   {% if current_path in ["", "index.html"] %}
-    {% set seo_description = "Engineering, technical audit, document and information management, project planning and engineering design for construction and infrastructure." %}
+    {% set seo_description = "We turn scattered files into usable technical information — with open standards, without locking you into a platform." %}
   {% elif current_path in ["pt/", "pt/index.html"] %}
-    {% set seo_description = "Engenharia, fiscalização, auditoria técnica, gestão de documentos e informações, planejamento e projetos de engenharia." %}
+    {% set seo_description = "Transformamos arquivos soltos em informação técnica utilizável — com padrões abertos, sem te prender em plataforma." %}
   {% elif current_path in ["es/", "es/index.html"] %}
-    {% set seo_description = "Ingeniería, fiscalización, auditoría técnica, gestión de documentos e información, planificación y proyectos de ingeniería." %}
+    {% set seo_description = "Transformamos archivos sueltos en información técnica utilizable — con estándares abiertos, sin atarte a una plataforma." %}
   {% elif page.meta and page.meta.description %}
     {% set seo_description = page.meta.description %}
   {% else %}
@@ -44,6 +44,7 @@
   <link rel="alternate" hreflang="es" href="{{ site_root }}/es/{{ equivalent_path }}" />
   <link rel="alternate" hreflang="x-default" href="{{ site_root }}/{{ equivalent_path }}" />
 
+  <link rel="icon" href="{{ 'assets/images/favicon.ico' | url }}" sizes="any" />
   <link rel="icon" href="{{ config.theme.favicon | url }}" />
   <meta name="generator" content="mkdocs-{{ mkdocs_version }}, Material for MkDocs" />
 {% endblock %}
@@ -51,11 +52,11 @@
 {% block htmltitle %}
   {% set current_path = (page.url | d("", true)).lstrip("/") %}
   {% if current_path in ["", "index.html"] %}
-    <title>Engineering and Information Services | Brasidata</title>
+    <title>Open, traceable technical information | Brasidata</title>
   {% elif current_path in ["pt/", "pt/index.html"] %}
-    <title>Engenharia e Gestão da Informação | Brasidata</title>
+    <title>Informação técnica aberta e rastreável | Brasidata</title>
   {% elif current_path in ["es/", "es/index.html"] %}
-    <title>Ingeniería y Gestión de Información | Brasidata</title>
+    <title>Información técnica abierta y trazable | Brasidata</title>
   {% else %}
     {{ super() }}
   {% endif %}

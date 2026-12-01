@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>404 | Brasidata</title>
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,600,700&display=fallback" />
+    <style>
+      :root { --green: #00c853; --text: #1b1b1b; --muted: #4a4a4a; --bg: #f6f7f4; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: Poppins, system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        padding: 2rem 1.25rem;
+      }
+      .wrap { max-width: 36rem; width: 100%; text-align: left; }
+      .logo { height: 2.25rem; width: auto; margin-bottom: 2rem; }
+      .code { color: var(--green); font-weight: 700; letter-spacing: 0.08em; font-size: 0.85rem; margin: 0 0 0.75rem; }
+      h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.75rem; }
+      p { color: var(--muted); line-height: 1.55; margin: 0 0 1.5rem; }
+      .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+      a.btn {
+        display: inline-block;
+        text-decoration: none;
+        border-radius: 4px;
+        padding: 0.65rem 1.1rem;
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+      a.btn-primary { background: var(--green); color: #fff; }
+      a.btn-ghost { color: var(--text); border: 1px solid #c9c9c9; }
+      .lang { display: none; }
+      .lang.is-active { display: block; }
+      noscript .lang { display: block; margin-bottom: 2rem; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <img class="logo" src="/assets/images/logo-text-dark.png" alt="Brasidata" />
+
+      <div class="lang" data-lang="pt">
+        <p class="code">404</p>
+        <h1>Página não encontrada</h1>
+        <p>O endereço que você abriu não existe ou foi movido. Volte para a página inicial ou fale com a Brasidata para agendar um diagnóstico.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/pt/">Ir para o início</a>
+          <a class="btn btn-ghost" href="/pt/contact/">Agende um diagnóstico</a>
+        </div>
+      </div>
+
+      <div class="lang" data-lang="es">
+        <p class="code">404</p>
+        <h1>Página no encontrada</h1>
+        <p>La dirección que abrió no existe o fue movida. Vuelva al inicio o hable con Brasidata para agendar un diagnóstico.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/es/">Ir al inicio</a>
+          <a class="btn btn-ghost" href="/es/contact/">Agenda un diagnóstico</a>
+        </div>
+      </div>
+
+      <div class="lang" data-lang="en">
+        <p class="code">404</p>
+        <h1>Page not found</h1>
+        <p>The address you opened does not exist or has been moved. Go back to the homepage or talk to Brasidata to schedule a diagnostic.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/">Go to homepage</a>
+          <a class="btn btn-ghost" href="/contact/">Schedule a diagnostic</a>
+        </div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var path = (window.location.pathname || "/").toLowerCase();
+        var lang = path === "/pt" || path.indexOf("/pt/") === 0 ? "pt"
+          : path === "/es" || path.indexOf("/es/") === 0 ? "es"
+          : "en";
+        document.documentElement.setAttribute("lang", lang === "pt" ? "pt-BR" : lang);
+        document.querySelectorAll(".lang").forEach(function (el) {
+          el.classList.toggle("is-active", el.getAttribute("data-lang") === lang);
+        });
+      })();
+    </script>
+    <noscript>
+      <style>
+        .lang { display: block !important; margin-bottom: 2rem; }
+      </style>
+    </noscript>
+  </body>
+</html>

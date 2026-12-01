@@ -46,6 +46,6 @@ InfoBIM can be used as a starting point to organize and work with engineering in
 
 If you do not want to install and operate the solution yourself, Brasidata offers additional levels for document and information management: online use with AI, assisted work and a fully managed service.
 
-<a href="document-management.md#pricing" class="md-button md-button--primary" data-umami-event="infobim-service-options-en">See the options</a>
+<a href="../document-management/#pricing" class="md-button md-button--primary" data-umami-event="infobim-service-options-en">See the options</a>
 
 </div>

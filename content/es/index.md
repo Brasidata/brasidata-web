@@ -7,177 +7,113 @@ hide:
 
 <section class="bd-auto-hero" markdown>
 <div class="bd-auto-hero__copy" markdown>
-<p class="bd-auto-kicker">BRASIDATA · INGENIERÍA + INFORMACIÓN</p>
+<p class="bd-auto-kicker">BRASIDATA · INFORMACIÓN TÉCNICA ABIERTA</p>
 
-# Información técnica para equipos que necesitan construir, controlar y entregar.
+# Información técnica abierta y trazable para quienes ya proyectan, construyen y operan.
 
-<p class="bd-auto-hero__lead">Supervisión de obra, auditoría técnica, gestión documental, planificación e ingeniería conectadas por datos trazables. Brasidata organiza lo que ya existe, reduce trabajo manual y devuelve contexto para la toma de decisiones técnicas.</p>
+<p class="bd-auto-hero__lead">Transformamos archivos sueltos en información técnica utilizable — con estándares abiertos, sin atarte a una plataforma.</p>
 
 <div class="bd-auto-actions" markdown>
-<a href="/es/contact/" class="md-button md-button--primary" data-umami-event="home-contact-hero-es">Hablar sobre un alcance</a>
-<a href="#entregamos" class="md-button" data-umami-event="home-services-hero-es">Ver cómo trabajamos</a>
+<a href="/es/contact/" class="md-button md-button--primary" data-umami-event="home-contact-hero-es">Agenda un diagnóstico</a>
+<a href="#ofertas" class="md-button" data-umami-event="home-services-hero-es">Ver servicios</a>
 </div>
 </div>
-<div class="bd-auto-hero__visual"><div class="bd-auto-live">obra · documentos · planificación · BIM</div></div>
+<div class="bd-auto-hero__visual"><div class="bd-auto-live">modelos · documentos · cronograma · operación</div></div>
 </section>
 
 <div class="bd-auto-metrics">
-<div class="bd-auto-metric"><strong>5 frentes</strong><span>ingeniería, obra, auditoría, documentos y planificación</span></div>
-<div class="bd-auto-metric"><strong>PDF · XLSX · IFC</strong><span>información conectada sin imponer una única plataforma</span></div>
-<div class="bd-auto-metric"><strong>obra → entrega</strong><span>trazabilidad a lo largo del ciclo técnico</span></div>
+<div class="bd-auto-metric"><strong>Estándares abiertos</strong><span>IFC, PDF y otros formatos que siguen siendo suyos</span></div>
+<div class="bd-auto-metric"><strong>Del proyecto a la operación</strong><span>información que no termina en la entrega de la obra</span></div>
+<div class="bd-auto-metric"><strong>Sin atadura de plataforma</strong><span>trabajamos con lo que usted ya usa</span></div>
 </div>
 
 <div class="bd-auto-strip">
-<span class="bd-auto-strip__label">Aplicación en</span><span>Obras</span><span>Proyectos</span><span>Contratos</span><span>Archivos técnicos</span><span>Operación</span>
+<span class="bd-auto-strip__label">Para</span><span>Proyectistas y constructoras</span><span>Gestores de información, BIM y facilities</span><span>Propietarios y operadores de activos</span><span>Europa y América Latina</span>
 </div>
 
-<section class="bd-auto-section bd-auto-section--line" id="entregamos" markdown>
+<section class="bd-auto-section bd-auto-section--line" id="ofertas" markdown>
 <div class="bd-auto-intro" markdown>
-<p class="bd-auto-kicker">QUÉ ENTREGAMOS</p>
+<p class="bd-auto-kicker">QUÉ HACEMOS</p>
 
-## Cuatro capacidades integradas en un único flujo.
+## Cuatro servicios para transformar archivos en información utilizable.
 
-Cada una resuelve una parte distinta del problema. Juntas conectan ejecución, evidencias, documentos, plazo e información de ingeniería sin obligar al cliente a reconstruir todo su entorno de trabajo.
+Brasidata es la capa de información técnica abierta y trazable. Trabajamos con proyectistas y constructoras que ya usan BIM u openBIM, con gestores de información, BIM y facilities, y con propietarios y operadores de edificios e infraestructura.
 </div>
 
 <div class="bd-auto-services">
 <div class="bd-auto-service">
-<div class="bd-auto-service__visual"><span class="bd-auto-visual-label">Obra · evidencia técnica</span></div>
+<div class="bd-auto-service__visual bd-auto-service__visual--docs"><span class="bd-auto-visual-label">Operación · formatos abiertos</span></div>
 <div class="bd-auto-service__copy" markdown>
-<div class="bd-auto-service__no">01 / SUPERVISIÓN DE OBRA</div>
+<div class="bd-auto-service__no">01 / DATABOOK · PAQUETE DE INFORMACIÓN PARA OPERACIÓN</div>
 
-### Lo que ocurre en campo debe convertirse en información utilizable.
+### Información que llega lista para operar y mantener, no solo para entregar la obra.
 
-Seguimiento técnico, registros, pendientes, conformidad y apoyo a mediciones y aceptación. La inspección deja de ser un conjunto suelto de fotos y observaciones para convertirse en evidencia trazable.
+Organizamos el paquete de información que la operación y el mantenimiento necesitan: documentos, modelos y registros en formatos abiertos, pensados para durar más allá de la entrega de la obra.
 
-<div class="bd-auto-service__facts"><div class="bd-auto-service__fact"><strong>Campo</strong><span>inspección y seguimiento</span></div><div class="bd-auto-service__fact"><strong>Evidencia</strong><span>fotos, registros y pendientes</span></div><div class="bd-auto-service__fact"><strong>Conformidad</strong><span>requisitos y aceptación</span></div></div>
+<div class="bd-auto-service__facts"><div class="bd-auto-service__fact"><strong>Operación</strong><span>listo para el uso cotidiano</span></div><div class="bd-auto-service__fact"><strong>Formatos abiertos</strong><span>información que sigue accesible</span></div><div class="bd-auto-service__fact"><strong>Longevidad</strong><span>datos que no envejecen en un cajón</span></div></div>
 </div>
 </div>
 
 <div class="bd-auto-service">
-<div class="bd-auto-service__visual bd-auto-service__visual--docs"><span class="bd-auto-visual-label">Auditoría · documentos · metadatos</span></div>
+<div class="bd-auto-service__visual bd-auto-service__visual--bim"><span class="bd-auto-visual-label">Modelo · documentos · plazo</span></div>
 <div class="bd-auto-service__copy" markdown>
-<div class="bd-auto-service__no">02 / AUDITORÍA + GESTIÓN DOCUMENTAL</div>
+<div class="bd-auto-service__no">02 / CONEXIÓN DE MODELO, DOCUMENTOS Y CRONOGRAMA</div>
 
-### Saber qué existe, qué es válido y qué no cuadra.
+### Su modelo BIM o Revit y sus documentos ya existen. El problema es que no conversan con la obra y con el cronograma. Nosotros los conectamos.
 
-Inventario, clasificación, revisiones, metadatos y análisis independiente de documentos y entregables. Carpetas, hojas de cálculo, GED y CDE pueden seguir existiendo; Brasidata estructura la información para que pueda encontrarse, compararse y auditarse.
+Vinculamos modelo, documentos técnicos y cronograma en el mismo contexto, para que la información de ingeniería acompañe la ejecución — sin exigir que todo migre a una única herramienta.
 
-<div class="bd-auto-service__facts"><div class="bd-auto-service__fact"><strong>Inventario</strong><span>qué existe y dónde está</span></div><div class="bd-auto-service__fact"><strong>Revisión</strong><span>qué está vigente</span></div><div class="bd-auto-service__fact"><strong>Relaciones</strong><span>cómo se conectan los archivos</span></div></div>
+<div class="bd-auto-service__facts"><div class="bd-auto-service__fact"><strong>Modelo</strong><span>BIM, Revit o IFC</span></div><div class="bd-auto-service__fact"><strong>Documentos</strong><span>el acervo que ya existe</span></div><div class="bd-auto-service__fact"><strong>Cronograma</strong><span>plazo ligado a la información</span></div></div>
 </div>
 </div>
 
 <div class="bd-auto-service">
-<div class="bd-auto-service__visual bd-auto-service__visual--plan"><span class="bd-auto-visual-label">Cronograma · avance · desviaciones</span></div>
+<div class="bd-auto-service__visual bd-auto-service__visual--plan"><span class="bd-auto-visual-label">Organización · trazabilidad</span></div>
 <div class="bd-auto-service__copy" markdown>
-<div class="bd-auto-service__no">03 / PLANIFICACIÓN + CONTROL</div>
+<div class="bd-auto-service__no">03 / ORGANIZACIÓN Y TRAZABILIDAD DE INFORMACIÓN TÉCNICA</div>
 
-### El cronograma debe conversar con la ejecución.
+### Menos tiempo buscando archivo, más tiempo decidiendo.
 
-Estructuración y revisión de cronogramas, seguimiento físico, análisis de desviaciones, replanificación y conexión entre plazo e información técnica. Documentos, evidencias y entregables pueden vincularse a las actividades para reducir la distancia entre plan y realidad.
+Estructuramos clasificación, revisiones, relaciones y procedencia para que la información técnica se encuentre, se verifique y se reutilice — sin depender de un software específico.
 
-<div class="bd-auto-service__facts"><div class="bd-auto-service__fact"><strong>Planificar</strong><span>estructura y lógica</span></div><div class="bd-auto-service__fact"><strong>Seguir</strong><span>avance y restricciones</span></div><div class="bd-auto-service__fact"><strong>Replanificar</strong><span>desviaciones y escenarios</span></div></div>
+<div class="bd-auto-service__facts"><div class="bd-auto-service__fact"><strong>Encontrar</strong><span>qué existe y dónde está</span></div><div class="bd-auto-service__fact"><strong>Rastrear</strong><span>revisión, origen y relaciones</span></div><div class="bd-auto-service__fact"><strong>Decidir</strong><span>información lista para usar</span></div></div>
 </div>
 </div>
 
 <div class="bd-auto-service">
-<div class="bd-auto-service__visual bd-auto-service__visual--bim"><span class="bd-auto-visual-label">Ingeniería · BIM · openBIM</span></div>
+<div class="bd-auto-service__visual"><span class="bd-auto-visual-label">Entrada · mapa de la información</span></div>
 <div class="bd-auto-service__copy" markdown>
-<div class="bd-auto-service__no">04 / INGENIERÍA + BIM</div>
+<div class="bd-auto-service__no">04 / DIAGNÓSTICO DE INFORMACIÓN TÉCNICA</div>
 
-### Proyecto e información tratados como partes del mismo problema.
+### La oferta de entrada: mapear lo que existe, las inconsistencias y las prioridades.
 
-Desarrollo, revisión, coordinación y soporte técnico con BIM y estándares abiertos cuando aportan valor. El modelo no necesita convertirse en el centro de todo; puede seguir siendo una fuente de información conectada a documentos, cronogramas y registros.
+Un diagnóstico de pago para ver el estado de la información técnica y decidir el siguiente paso con claridad — antes de estructurar un databook, conectar modelo y cronograma o reorganizar el acervo.
 
-<div class="bd-auto-service__facts"><div class="bd-auto-service__fact"><strong>Proyecto</strong><span>desarrollo y revisión</span></div><div class="bd-auto-service__fact"><strong>Coordinación</strong><span>interfaces entre disciplinas</span></div><div class="bd-auto-service__fact"><strong>Interoperabilidad</strong><span>IFC y formatos abiertos</span></div></div>
+<div class="bd-auto-service__facts"><div class="bd-auto-service__fact"><strong>Mapear</strong><span>lo que existe hoy</span></div><div class="bd-auto-service__fact"><strong>Confrontar</strong><span>inconsistencias y vacíos</span></div><div class="bd-auto-service__fact"><strong>Priorizar</strong><span>qué resolver primero</span></div></div>
+
+<div class="bd-auto-actions" markdown>
+<a href="/es/contact/" class="md-button md-button--primary" data-umami-event="home-diagnostic-card-es">Agenda un diagnóstico</a>
 </div>
 </div>
 </div>
-</section>
-
-<section class="bd-auto-work" markdown>
-<div class="bd-auto-intro" markdown>
-<p class="bd-auto-kicker">EN OBRA · EN PROYECTO · EN EL ARCHIVO</p>
-
-## No es una presentación. Es información trabajando.
-
-Brasidata trabaja sobre el material real del cliente: registros de campo, planos, hojas de cálculo, cronogramas, modelos, informes y documentos técnicos. El resultado debe volver al proceso de ingeniería, no a una carpeta de demostración.
-</div>
-
-<div class="bd-auto-work-grid">
-<div class="bd-auto-work-card"><div class="bd-auto-work-card__caption"><span>Campo · supervisión</span><strong>Registro técnico conectado con lugar, fecha y pendiente</strong></div></div>
-<div class="bd-auto-work-card"><div class="bd-auto-work-card__caption"><span>Documentos</span><strong>Clasificación, revisión y metadatos</strong></div></div>
-<div class="bd-auto-work-card"><div class="bd-auto-work-card__caption"><span>Planificación</span><strong>Cronograma conectado a la ejecución</strong></div></div>
-<div class="bd-auto-work-card"><div class="bd-auto-work-card__caption"><span>BIM · información</span><strong>Modelos relacionados con archivos y contexto técnico</strong></div></div>
-<div class="bd-auto-work-card"><div class="bd-auto-work-card__caption"><span>Auditoría</span><strong>Inconsistencias y lagunas visibles</strong></div></div>
-<div class="bd-auto-work-card"><div class="bd-auto-work-card__caption"><span>Entrega</span><strong>Datos y estructuras que siguen siendo utilizables</strong></div></div>
-</div>
-</section>
-
-<section class="bd-auto-section bd-auto-section--line" markdown>
-<div class="bd-auto-intro" markdown>
-<p class="bd-auto-kicker">MÉTODO BRASIDATA</p>
-
-## Cuatro etapas. Un ciclo cerrado de información.
-
-Diagnosticar el entorno, estructurar la información, operar sobre el problema real y devolver continuidad al equipo.
-</div>
-<div class="bd-auto-method">
-<div class="bd-auto-method__step" markdown><span class="bd-auto-method__no">01 · DIAGNÓSTICO</span>#### Entender el entorno<p>Mapear archivos, herramientas, responsabilidades, requisitos y los puntos donde se pierde información.</p></div>
-<div class="bd-auto-method__step" markdown><span class="bd-auto-method__no">02 · ESTRUCTURACIÓN</span>#### Organizar el contexto<p>Definir clasificación, metadatos, relaciones, criterios de verificación e interfaces entre personas y sistemas.</p></div>
-<div class="bd-auto-method__step" markdown><span class="bd-auto-method__no">03 · EJECUCIÓN</span>#### Trabajar sobre el problema<p>Aplicar supervisión, auditoría, planificación, ingeniería y automatización donde cada capacidad realmente ayude.</p></div>
-<div class="bd-auto-method__step" markdown><span class="bd-auto-method__no">04 · CONTINUIDAD</span>#### Devolver información utilizable<p>Entregar registros y estructuras que puedan seguir consultándose, auditándose y ampliándose.</p></div>
 </div>
 </section>
 
 <section class="bd-auto-platform" id="infobim" markdown>
 <div class="bd-auto-platform__intro" markdown>
-<p class="bd-auto-kicker">INFOBIM · CAPA DIGITAL</p>
+<p class="bd-auto-kicker">INFOBIM · HERRAMIENTA ABIERTA</p>
 
-## Cuando tiene sentido, toda la información puede vivir en una única interfaz.
+## El trabajo se apoya en una herramienta de código abierto.
 
-InfoBIM trabaja sobre los archivos del proyecto para conectar documentos, modelos, cronogramas, metadatos y otros datos técnicos. La propuesta es añadir contexto y automatización sin encerrar el proceso en una plataforma propietaria.
+[InfoBIM](https://infobim.org) es la herramienta open source que sustenta el trabajo de Brasidata: opera sobre los archivos que usted ya usa y añade contexto y trazabilidad sin atar el proceso a una plataforma propietaria.
 
-<div class="bd-auto-platform__chips"><span>documentos</span><span>IFC / openBIM</span><span>cronogramas</span><span>metadatos</span><span>HTML</span><span>uso local</span></div>
-<div class="bd-auto-actions" markdown><a href="/es/infobim/" class="md-button md-button--primary" data-umami-event="home-infobim-platform-es">Conocer InfoBIM</a><a href="/es/document-management/" class="md-button" data-umami-event="home-docs-platform-es">Gestión documental</a></div>
+<div class="bd-auto-platform__chips"><span>código abierto</span><span>IFC / openBIM</span><span>documentos</span><span>uso local</span></div>
+<div class="bd-auto-actions" markdown><a href="https://infobim.org" class="md-button md-button--primary" data-umami-event="home-infobim-org-es" target="_blank" rel="noopener">Conocer InfoBIM</a><a href="/es/infobim/" class="md-button" data-umami-event="home-infobim-page-es">Cómo lo usamos en el trabajo</a></div>
 </div>
 
 <div class="bd-auto-browser">
 <div class="bd-auto-browser__bar"><div class="bd-auto-browser__dots"><i></i><i></i><i></i></div><div class="bd-auto-browser__address">proyecto / información / contexto</div></div>
-<div class="bd-auto-browser__body"><div class="bd-auto-browser__nav"><span>Vista general</span><span>Documentos</span><span>Modelo</span><span>Cronograma</span><span>Evidencias</span><span>Metadatos</span></div><div class="bd-auto-browser__canvas"><div class="bd-auto-browser__panel"><b>Contexto del elemento</b><span></span><span></span><span></span><span></span></div></div></div>
-</div>
-</section>
-
-<section class="bd-auto-section bd-auto-section--line" markdown>
-<div class="bd-auto-intro" markdown>
-<p class="bd-auto-kicker">INFOBIM · POR DENTRO</p>
-
-## El archivo sigue siendo archivo. El contexto aparece a su alrededor.
-
-En lugar de sustituir los formatos de trabajo, la capa digital relaciona lo que ya existe y deja la información accesible en el navegador.
-</div>
-<div class="bd-auto-modules">
-<div class="bd-auto-module" markdown><div class="bd-auto-module__visual"></div><span class="bd-auto-module__no">01 / DOCUMENTOS</span>### Archivo técnico con contexto<p>Archivos, clasificación, revisiones y metadatos organizados para búsqueda y relaciones.</p></div>
-<div class="bd-auto-module" markdown><div class="bd-auto-module__visual"></div><span class="bd-auto-module__no">02 / BIM</span>### IFC conectado con la información del proyecto<p>El modelo puede participar del flujo sin convertirse en requisito para todo lo demás.</p></div>
-<div class="bd-auto-module" markdown><div class="bd-auto-module__visual"></div><span class="bd-auto-module__no">03 / PLANIFICACIÓN</span>### Plazo relacionado con entregables<p>Actividades, fechas e información técnica pueden compartir el mismo contexto.</p></div>
-<div class="bd-auto-module" markdown><div class="bd-auto-module__visual"></div><span class="bd-auto-module__no">04 / EVIDENCIAS</span>### Campo conectado a documentos<p>Registros y pendientes pueden apuntar a archivos, requisitos y elementos.</p></div>
-<div class="bd-auto-module" markdown><div class="bd-auto-module__visual"></div><span class="bd-auto-module__no">05 / AUTOMATIZACIÓN</span>### Menos trabajo repetitivo<p>Lectura, clasificación e integración pueden automatizarse manteniendo trazabilidad.</p></div>
-<div class="bd-auto-module" markdown><div class="bd-auto-module__visual"></div><span class="bd-auto-module__no">06 / FORMATOS ABIERTOS</span>### La información sigue siendo portable<p>Las estructuras abiertas reducen dependencia de proveedor, licencia o aplicación concreta.</p></div>
-</div>
-</section>
-
-<section class="bd-auto-section bd-auto-section--line" markdown>
-<div class="bd-auto-mobile">
-<div class="bd-auto-phone"><div class="bd-auto-phone__screen"></div></div>
-<div class="bd-auto-mobile__copy" markdown>
-<p class="bd-auto-kicker">EN CAMPO</p>
-
-## La información debe llegar donde ocurre la decisión.
-
-Las interfaces web permiten consultar contexto técnico sin depender de una estación de trabajo completa. El objetivo es acortar el camino entre lo que está en los archivos y lo que necesita comprobarse en obra.
-
-<div class="bd-auto-mobile__chips"><span>navegador</span><span>HTML</span><span>IFC</span><span>documentos</span><span>offline cuando aplique</span></div>
-</div>
+<div class="bd-auto-browser__body"><div class="bd-auto-browser__nav"><span>Visión general</span><span>Documentos</span><span>Modelo</span><span>Cronograma</span><span>Metadatos</span></div><div class="bd-auto-browser__canvas"><div class="bd-auto-browser__panel"><b>Contexto del elemento</b><span></span><span></span><span></span><span></span></div></div></div>
 </div>
 </section>
 
@@ -185,25 +121,25 @@ Las interfaces web permiten consultar contexto técnico sin depender de una esta
 <div class="bd-auto-intro" markdown>
 <p class="bd-auto-kicker">POR QUÉ BRASIDATA</p>
 
-## La tecnología solo interesa cuando mejora el trabajo de ingeniería.
+## Información utilizable, en los formatos que siguen siendo suyos.
 
-Brasidata parte del proceso real y utiliza software, automatización, IA y BIM como capacidades de apoyo, no como fines en sí mismos.
+Brasidata parte de los archivos, modelos y procesos que usted ya tiene. La tecnología, la automatización y los estándares abiertos entran para mejorar el trabajo de ingeniería — no para sustituir todo el entorno.
 </div>
 <div class="bd-auto-reasons">
-<div class="bd-auto-reason" markdown>#### Ingeniería antes que plataforma<p>El alcance nace del problema técnico, no de la herramienta disponible.</p></div>
-<div class="bd-auto-reason" markdown>#### Integración sin migración forzada<p>Es posible trabajar sobre carpetas, hojas de cálculo, documentos, CAD, BIM y sistemas existentes.</p></div>
-<div class="bd-auto-reason" markdown>#### Información trazable<p>Relaciones, revisiones, evidencias y decisiones quedan estructuradas para consulta y auditoría.</p></div>
-<div class="bd-auto-reason" markdown>#### Formatos reutilizables<p>Siempre que sea posible, la entrega sigue siendo accesible fuera de una aplicación específica.</p></div>
+<div class="bd-auto-reason" markdown>#### Estándares abiertos, sin atadura de plataforma<p>La entrega permanece accesible fuera de una aplicación, licencia o proveedor específico.</p></div>
+<div class="bd-auto-reason" markdown>#### Trabajamos con lo que usted ya usa<p>Los modelos BIM o Revit, documentos, cronogramas y carpetas pueden seguir en su lugar.</p></div>
+<div class="bd-auto-reason" markdown>#### Información trazable<p>Las relaciones, revisiones y procedencia quedan explícitas para consulta, operación y decisión.</p></div>
+<div class="bd-auto-reason" markdown>#### Del archivo suelto a la decisión técnica<p>El objetivo es información utilizable — para entregar, operar y mantener.</p></div>
 </div>
 </section>
 
 <section class="bd-auto-cta" markdown>
 <div markdown>
-## ¿Demasiada información y demasiado poco contexto?
+## ¿Por dónde empezar?
 </div>
 <div markdown>
-<p>Muestre el problema real: una obra, un archivo técnico, un cronograma, un conjunto de entregables o un proceso que hoy depende de trabajo manual para funcionar.</p>
-<div class="bd-auto-actions" markdown><a href="/es/contact/" class="md-button md-button--primary" data-umami-event="home-contact-bottom-es">Hablar con Brasidata</a><a href="/es/services/" class="md-button" data-umami-event="home-services-bottom-es">Ver servicios</a></div>
+<p>El Diagnóstico de Información Técnica es la oferta de entrada: mapeamos lo que existe, las inconsistencias y las prioridades. A partir de ahí, seguimos hacia el paquete de operación, la conexión entre modelo, documentos y cronograma, o la organización del acervo.</p>
+<div class="bd-auto-actions" markdown><a href="/es/contact/" class="md-button md-button--primary" data-umami-event="home-contact-bottom-es">Agenda un diagnóstico</a><a href="/es/services/" class="md-button" data-umami-event="home-services-bottom-es">Ver servicios</a></div>
 </div>
 </section>
 

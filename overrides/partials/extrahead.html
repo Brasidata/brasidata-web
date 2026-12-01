@@ -3,16 +3,16 @@
 {% set current_path = (page.url | d("", true)).lstrip("/") %}
 {% set site_root = config.site_url.rstrip("/") %}
 {% if current_path in ["", "index.html"] %}
-  {% set seo_title = "Construction Scheduling and Planning | Brasidata" %}
-  {% set seo_description = "Construction scheduling and planning for the construction industry. Build, review and track schedules with AI, expert support or a fully managed service." %}
+  {% set seo_title = "Open, traceable technical information | Brasidata" %}
+  {% set seo_description = "We turn scattered files into usable technical information — with open standards, without locking you into a platform." %}
   {% set seo_locale = "en_US" %}
 {% elif current_path in ["pt/", "pt/index.html"] %}
-  {% set seo_title = "Cronograma de Obra e Planejamento | Brasidata" %}
-  {% set seo_description = "Cronograma de obra e planejamento para construção civil. Crie, revise e acompanhe cronogramas com IA, apoio técnico ou serviço completo da Brasidata." %}
+  {% set seo_title = "Informação técnica aberta e rastreável | Brasidata" %}
+  {% set seo_description = "Transformamos arquivos soltos em informação técnica utilizável — com padrões abertos, sem te prender em plataforma." %}
   {% set seo_locale = "pt_BR" %}
 {% elif current_path in ["es/", "es/index.html"] %}
-  {% set seo_title = "Cronogramas y Planificación de Obra | Brasidata" %}
-  {% set seo_description = "Cronogramas y planificación de obra para la construcción. Crea, revisa y controla cronogramas con IA, apoyo técnico o servicio completo de Brasidata." %}
+  {% set seo_title = "Información técnica abierta y trazable | Brasidata" %}
+  {% set seo_description = "Transformamos archivos sueltos en información técnica utilizable — con estándares abiertos, sin atarte a una plataforma." %}
   {% set seo_locale = "es_ES" %}
 {% else %}
   {% set seo_title = (page.meta.title if page.meta and page.meta.title else page.title) ~ " | Brasidata" %}
@@ -34,7 +34,7 @@
 <meta property="og:description" content="{{ seo_description }}" />
 <meta property="og:url" content="{{ canonical_url }}" />
 <meta property="og:image" content="{{ social_image }}" />
-<meta property="og:image:alt" content="Brasidata — construction scheduling and data engineering" />
+<meta property="og:image:alt" content="Brasidata — open, traceable technical information" />
 <meta property="og:locale" content="{{ seo_locale }}" />
 {% if seo_locale != "en_US" %}<meta property="og:locale:alternate" content="en_US" />{% endif %}
 {% if seo_locale != "pt_BR" %}<meta property="og:locale:alternate" content="pt_BR" />{% endif %}
@@ -117,56 +117,13 @@
     var globeSvg =
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m6.92 6h-2.95a15.8 15.8 0 0 0-1.42-3.37A8.02 8.02 0 0 1 18.92 8M12 4c.88 1.28 1.58 2.64 2.06 4H9.94C10.42 6.64 11.12 5.28 12 4M4.26 14A7.8 7.8 0 0 1 4 12c0-.69.09-1.36.26-2h3.38c-.08.66-.14 1.33-.14 2s.06 1.34.14 2zm1.82 4h2.95c.41 1.18.9 2.33 1.42 3.37A8.02 8.02 0 0 1 6.08 18M9.03 8H6.08a8.02 8.02 0 0 1 4.37-3.37A15.8 15.8 0 0 0 9.03 8m0 10c.48 1.36 1.18 2.72 2.97 4-.88-1.28-1.58-2.64-2.06-4zm1.03-2h3.88c.08-.66.14-1.33.14-2s-.06-1.34-.14-2H10.06c-.08.66-.14 1.33-.14 2s.06 1.34.14 2m4.91 2h2.95a8.02 8.02 0 0 1-4.37 3.37c.52-1.04 1.01-2.19 1.42-3.37M16.97 16c.08-.66.14-1.33.14-2s-.06-1.34-.14-2h3.38c.17.64.26 1.31.26 2s-.09 1.36-.26 2zM15.97 10H8.03c-.1.66-.17 1.33-.17 2s.07 1.34.17 2h7.94c.1-.66.17-1.33.17-2s-.07-1.34-.17-2"/></svg>';
 
-    function getLanguage() {
-      var lang = (document.documentElement.getAttribute("lang") || "en").toLowerCase();
-      return lang.startsWith("pt") ? "pt" : lang.startsWith("es") ? "es" : "en";
-    }
-
     function ensureGlobeIcon() {
       var btn = document.querySelector('button[aria-label="Select language"]');
       if (btn) btn.innerHTML = globeSvg;
     }
 
-    function getDataEngineeringHref(lang) {
-      if (lang !== "pt") return null;
-      var homePrefix = "/pt/";
-      var isHome = window.location.pathname === homePrefix || window.location.pathname === homePrefix + "index.html";
-      return isHome ? "#data-engineering" : homePrefix + "#data-engineering";
-    }
-
-    function ensureDataEngineeringMenuLink() {
-      var lang = getLanguage();
-      var href = getDataEngineeringHref(lang);
-      if (!href) return;
-
-      var list =
-        document.querySelector('.md-sidebar--primary .md-nav--primary .md-nav__list') ||
-        document.querySelector('.md-sidebar--primary .md-nav__list') ||
-        document.querySelector('.md-nav--primary .md-nav__list');
-      if (!list) return;
-
-      var existing = list.querySelector('#bd-nav-data-engineering');
-      if (!existing) {
-        var li = document.createElement("li");
-        li.className = "md-nav__item";
-        li.id = "bd-nav-data-engineering";
-
-        var a = document.createElement("a");
-        a.className = "md-nav__link";
-        a.textContent = "Engenharia de Dados";
-
-        li.appendChild(a);
-        list.appendChild(li);
-        existing = li;
-      }
-
-      var link = existing.querySelector("a");
-      if (link) link.setAttribute("href", href);
-    }
-
     function syncUi() {
       ensureGlobeIcon();
-      ensureDataEngineeringMenuLink();
     }
 
     if (document.readyState === "loading") {

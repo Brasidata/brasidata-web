@@ -10,7 +10,7 @@ hide:
 <p class="bd-lead">Inventarie, identifique, classifique e organize desenhos, PDFs, planilhas e outros documentos técnicos sem precisar trocar todo o seu ambiente de trabalho.</p>
 
 <a href="#pricing" class="md-button md-button--primary" data-umami-event="doc-options-pt">Ver formas de trabalhar</a>
-<a href="contact.md" class="md-button" data-umami-event="doc-contact-pt">Fale conosco</a>
+<a href="../contact/" class="md-button" data-umami-event="doc-contact-pt">Fale conosco</a>
 
 </div>
 
@@ -71,7 +71,7 @@ A Brasidata trabalha sobre a documentação que a engenharia já produz. O objet
     </ul>
 
     <div class="bd-pricing__cta">
-      <a href="infobim.md" class="md-button md-button--primary" data-umami-event="doc-diy-infobim-pt">Conhecer o InfoBIM</a>
+      <a href="../infobim/" class="md-button md-button--primary" data-umami-event="doc-diy-infobim-pt">Conhecer o InfoBIM</a>
     </div>
   </li>
 
@@ -92,7 +92,7 @@ A Brasidata trabalha sobre a documentação que a engenharia já produz. O objet
     </ul>
 
     <div class="bd-pricing__cta">
-      <a href="contact.md" class="md-button md-button--primary" data-umami-event="doc-online-ai-pt">Quero usar online</a>
+      <a href="../contact/" class="md-button md-button--primary" data-umami-event="doc-online-ai-pt">Quero usar online</a>
     </div>
   </li>
 
@@ -113,7 +113,7 @@ A Brasidata trabalha sobre a documentação que a engenharia já produz. O objet
     </ul>
 
     <div class="bd-pricing__cta">
-      <a href="contact.md" class="md-button md-button--primary" data-umami-event="doc-together-pt">Fazer juntos</a>
+      <a href="../contact/" class="md-button md-button--primary" data-umami-event="doc-together-pt">Fazer juntos</a>
     </div>
   </li>
 
@@ -134,7 +134,7 @@ A Brasidata trabalha sobre a documentação que a engenharia já produz. O objet
     </ul>
 
     <div class="bd-pricing__cta">
-      <a href="contact.md" class="md-button md-button--primary" data-umami-event="doc-managed-pt">Solicitar proposta</a>
+      <a href="../contact/" class="md-button md-button--primary" data-umami-event="doc-managed-pt">Solicitar proposta</a>
     </div>
   </li>
 </ul>
@@ -154,7 +154,7 @@ A Brasidata pode trabalhar com o acervo onde ele já está e entregar resultados
 
 ## Comece com o nível de envolvimento que fizer sentido.
 
-<a href="infobim.md" class="md-button md-button--primary" data-umami-event="doc-bottom-infobim-pt">Começar pelo InfoBIM</a>
-<a href="contact.md" class="md-button" data-umami-event="doc-bottom-contact-pt">Conversar sobre o acervo</a>
+<a href="../infobim/" class="md-button md-button--primary" data-umami-event="doc-bottom-infobim-pt">Começar pelo InfoBIM</a>
+<a href="../contact/" class="md-button" data-umami-event="doc-bottom-contact-pt">Conversar sobre o acervo</a>
 
 </div>

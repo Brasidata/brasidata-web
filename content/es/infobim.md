@@ -46,6 +46,6 @@ InfoBIM puede ser el punto de partida para organizar y trabajar con información
 
 Si no quieres instalar y operar la solución por tu cuenta, Brasidata ofrece niveles adicionales para gestión de documentos e información: uso online con IA, trabajo asistido y servicio completo.
 
-<a href="document-management.md#pricing" class="md-button md-button--primary" data-umami-event="infobim-service-options-es">Ver las opciones</a>
+<a href="../document-management/#pricing" class="md-button md-button--primary" data-umami-event="infobim-service-options-es">Ver las opciones</a>
 
 </div>

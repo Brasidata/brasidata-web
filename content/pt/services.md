@@ -1,47 +1,74 @@
+---
+description: Databook para operação, conexão de modelo, documentos e cronograma, organização e rastreabilidade de informação técnica, e diagnóstico de informação técnica.
+hide:
+  - toc
+---
+
 # Serviços
 
-A Brasidata atua em engenharia, gestão da informação e tecnologia aplicada a projetos e obras. O escopo pode ser pontual, recorrente ou integrado a uma equipe já existente.
+A Brasidata é a camada de informação técnica aberta e rastreável. Transformamos arquivos soltos em informação técnica utilizável — com padrões abertos, sem te prender em plataforma.
 
-## Fiscalização de Obras e Serviços
+Trabalhamos com projetistas e construtoras que já usam BIM ou openBIM, com gestores de informação, BIM e facilities, e com proprietários e operadores de edifícios e infraestrutura — no Brasil, na Europa e na América Latina.
 
-- Acompanhamento técnico de campo
-- Registros e evidências de execução
-- Verificação de conformidade e pendências
-- Apoio à medição, aceite e tomada de decisão
+O [InfoBIM](https://infobim.org) é a ferramenta de código aberto que sustenta esse trabalho.
 
-## Auditoria Técnica
+<div class="bd-auto-actions" markdown>
+[Agende um diagnóstico](contact.md){ .md-button .md-button--primary data-umami-event="services-diagnostic-top-pt" }
+</div>
 
-- Revisão independente de documentos e entregáveis
-- Verificação de consistência de dados e registros
-- Avaliação de processos, requisitos e conformidade
-- Identificação de desvios, lacunas e retrabalho potencial
+<a id="databook"></a>
+## Databook / Pacote de Informação para Operação
+**Informação que chega pronta para operar e manter, não só para entregar a obra.**
 
-## Gestão de Documentos e Informações
+O pacote de informação da obra precisa sobreviver à entrega. Organizamos documentos, modelos e registros em formatos abertos, com a estrutura que a operação e a manutenção realmente usam — para que a informação continue acessível e reutilizável ao longo da vida do ativo.
 
-- Inventário e organização de acervos técnicos
-- Classificação, cadastro e controle de revisões
-- Estruturação de registros e metadados
-- Integração com pastas, planilhas, GED, CDE e outros sistemas
-- Automação de leitura e classificação quando aplicável
+- Pacote de informação orientado à operação e à manutenção
+- Formatos abertos, para a informação não ficar presa a uma ferramenta
+- Longevidade dos dados depois da entrega da obra
 
-[Ver formas de trabalhar com Gestão de Documentos](document-management.md)
+<a id="conexao"></a>
+## Conexão de Modelo, Documentos e Cronograma
+**Seu modelo BIM ou Revit e seus documentos já existem. O problema é que eles não conversam com a obra e com o cronograma. Nós conectamos.**
 
-## Planejamento e Controle de Projetos e Obras
+Ligamos o modelo, o acervo técnico e o cronograma no mesmo contexto. A informação da engenharia passa a acompanhar a execução, sem exigir que o cliente reconstrua o ambiente de trabalho ou migre tudo para uma única plataforma.
 
-- Estruturação e revisão de cronogramas
-- Acompanhamento físico e análise de desvios
-- Replanejamento e cenários
-- Integração entre prazo, documentos e informações de execução
+- Conexão entre modelo BIM, Revit ou IFC e documentos técnicos
+- Relação entre prazo, entregáveis e informação de projeto
+- Trabalho sobre os arquivos e sistemas que você já utiliza
 
-## Projetos de Engenharia
+<a id="organizacao"></a>
+## Organização e Rastreabilidade de Informação Técnica
+**Menos tempo caçando arquivo, mais tempo decidindo.**
 
-- Elaboração e desenvolvimento de projetos
-- Revisão técnica
-- Compatibilização entre disciplinas
-- Suporte à coordenação e às informações de projeto
+Estruturamos classificação, revisões, relações e proveniência da informação técnica. O objetivo é encontrar o que existe, saber o que está válido e reutilizar o que já foi produzido — com rastreabilidade, sem depender de um software específico.
 
-## Tecnologia como capacidade transversal
+- Inventário, classificação e controle de revisões
+- Relações e proveniência explícitas entre arquivos e registros
+- Informação consultável e reutilizável, independente de plataforma
 
-Automação, Inteligência Artificial, dados estruturados, padrões abertos e BIM são utilizados quando melhoram a execução do serviço. A Brasidata não exige que o cliente substitua suas ferramentas ou reconstrua todo o processo para começar.
+<a id="diagnostico"></a>
+## Diagnóstico de Informação Técnica
+**A oferta de entrada: mapear o que existe, as inconsistências e as prioridades.**
 
-[Solicitar proposta](contact.md)
+O diagnóstico é um serviço pago para enxergar o estado da informação técnica antes de avançar. Mapeamos o que já existe, apontamos inconsistências e lacunas, e priorizamos o que resolve primeiro — seja um databook para operação, a conexão entre modelo, documentos e cronograma, ou a organização do acervo.
+
+- Mapeamento do que existe hoje
+- Identificação de inconsistências, lacunas e riscos de informação
+- Priorização clara do próximo passo
+
+<div class="bd-auto-actions" markdown>
+[Agende um diagnóstico](contact.md){ .md-button .md-button--primary data-umami-event="services-diagnostic-mid-pt" }
+</div>
+
+## InfoBIM, a ferramenta que sustenta o trabalho
+
+O trabalho da Brasidata se apoia no [InfoBIM](https://infobim.org), ferramenta open source para informação de engenharia. Ela opera sobre os arquivos que você já usa e acrescenta contexto e rastreabilidade sem prender o processo a uma plataforma proprietária.
+
+[Conhecer o InfoBIM](https://infobim.org){ .md-button .md-button--primary data-umami-event="services-infobim-org-pt" }
+[Como usamos no trabalho](infobim.md){ .md-button data-umami-event="services-infobim-page-pt" }
+
+## Por onde começar
+
+O Diagnóstico de Informação Técnica é o caminho de entrada. A partir dele, seguimos para o pacote de operação, a conexão entre modelo, documentos e cronograma, ou a organização e a rastreabilidade do acervo.
+
+[Agende um diagnóstico](contact.md){ .md-button .md-button--primary data-umami-event="services-diagnostic-bottom-pt" }

@@ -1,47 +1,74 @@
+---
+description: Databook for operations, connecting model, documents and schedule, organization and traceability of technical information, and a technical information diagnostic.
+hide:
+  - toc
+---
+
 # Services
 
-Brasidata works across engineering, information management and technology applied to projects and construction. Engagements can be targeted, recurring or integrated with an existing team.
+Brasidata is the open, traceable technical-information layer. We turn scattered files into usable technical information — with open standards, without locking you into a platform.
 
-## Construction and Service Supervision
+We work with engineering firms and builders already using BIM or openBIM, with information, BIM and facility managers, and with owners and operators of buildings and infrastructure — in Brazil, Europe and Latin America.
 
-- Field technical follow-up
-- Execution records and evidence
-- Compliance and outstanding-item verification
-- Support for measurement, acceptance and decision-making
+[InfoBIM](https://infobim.org) is the open-source tool that underpins this work.
 
-## Technical Audit
+<div class="bd-auto-actions" markdown>
+[Schedule a diagnostic](contact.md){ .md-button .md-button--primary data-umami-event="services-diagnostic-top-en" }
+</div>
 
-- Independent review of documents and deliverables
-- Consistency checks across data and records
-- Review of processes, requirements and compliance
-- Identification of deviations, gaps and potential rework
+<a id="databook"></a>
+## Databook / Information Pack for Operations
+**Information that arrives ready to operate and maintain, not only to hand over the works.**
 
-## Document and Information Management
+The project's information pack needs to outlive handover. We organize documents, models and records in open formats, with the structure that operations and maintenance actually use — so the information remains accessible and reusable throughout the life of the asset.
 
-- Inventory and organization of technical document collections
-- Classification, registration and revision control
-- Structuring of document registers and metadata
-- Integration with folders, spreadsheets, EDMS, CDE and other systems
-- Automated reading and classification when appropriate
+- Information pack oriented to operations and maintenance
+- Open formats, so information is not locked into a tool
+- Data longevity after project handover
 
-[See ways to work with Document Management](document-management.md)
+<a id="connection"></a>
+## Connecting Model, Documents and Schedule
+**Your BIM or Revit model and your documents already exist. The problem is that they do not talk to the site and the schedule. We connect them.**
 
-## Project and Construction Planning & Control
+We link the model, the technical archive and the schedule in the same context. Engineering information then follows execution, without requiring the client to rebuild the working environment or move everything onto a single platform.
 
-- Schedule development and review
-- Physical progress tracking and variance analysis
-- Replanning and scenario analysis
-- Integration of schedule, documents and execution information
+- Connection between a BIM, Revit or IFC model and technical documents
+- Relationship between time, deliverables and design information
+- Work on the files and systems you already use
 
-## Engineering Design
+<a id="organization"></a>
+## Organization and Traceability of Technical Information
+**Less time hunting for files, more time deciding.**
 
-- Engineering design development
-- Technical review
-- Multidiscipline coordination
-- Support for design coordination and project information
+We structure classification, revisions, relationships and provenance of technical information. The goal is to find what exists, know what is valid and reuse what has already been produced — with traceability, without depending on a specific software tool.
 
-## Technology as a cross-cutting capability
+- Inventory, classification and revision control
+- Explicit relationships and provenance between files and records
+- Information that can be queried and reused, independent of platform
 
-Automation, Artificial Intelligence, structured data, open standards and BIM are used when they improve service delivery. Brasidata does not require clients to replace their tools or rebuild the entire process before starting.
+<a id="diagnostic"></a>
+## Technical Information Diagnostic
+**The entry offer: map what exists, the inconsistencies and the priorities.**
 
-[Request a proposal](contact.md)
+The diagnostic is a paid service to see the state of the technical information before going further. We map what already exists, identify inconsistencies and gaps, and prioritize what to solve first — whether that is a databook for operations, the connection between model, documents and schedule, or the organization of the archive.
+
+- Mapping of what exists today
+- Identification of inconsistencies, gaps and information risks
+- A clear prioritization of the next step
+
+<div class="bd-auto-actions" markdown>
+[Schedule a diagnostic](contact.md){ .md-button .md-button--primary data-umami-event="services-diagnostic-mid-en" }
+</div>
+
+## InfoBIM, the tool that underpins the work
+
+Brasidata's work is underpinned by [InfoBIM](https://infobim.org), an open-source tool for engineering information. It operates on the files you already use and adds context and traceability without locking the process into a proprietary platform.
+
+[Explore InfoBIM](https://infobim.org){ .md-button .md-button--primary data-umami-event="services-infobim-org-en" }
+[How we use it in the work](infobim.md){ .md-button data-umami-event="services-infobim-page-en" }
+
+## Where to start
+
+The Technical Information Diagnostic is the entry path. From there, we move on to the operations pack, the connection between model, documents and schedule, or the organization and traceability of the archive.
+
+[Schedule a diagnostic](contact.md){ .md-button .md-button--primary data-umami-event="services-diagnostic-bottom-en" }

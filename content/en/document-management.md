@@ -10,7 +10,7 @@ hide:
 <p class="bd-lead">Inventory, identify, classify and organize drawings, PDFs, spreadsheets and other technical documents without replacing your entire working environment.</p>
 
 <a href="#pricing" class="md-button md-button--primary" data-umami-event="doc-options-en">See ways to work</a>
-<a href="contact.md" class="md-button" data-umami-event="doc-contact-en">Contact us</a>
+<a href="../contact/" class="md-button" data-umami-event="doc-contact-en">Contact us</a>
 
 </div>
 
@@ -63,7 +63,7 @@ Brasidata works with the documentation engineering teams already produce. The go
       <li>No need to send files to Brasidata</li>
       <li>Open source under Apache 2.0</li>
     </ul>
-    <div class="bd-pricing__cta"><a href="infobim.md" class="md-button md-button--primary" data-umami-event="doc-diy-infobim-en">Explore InfoBIM</a></div>
+    <div class="bd-pricing__cta"><a href="../infobim/" class="md-button md-button--primary" data-umami-event="doc-diy-infobim-en">Explore InfoBIM</a></div>
   </li>
 
   <li class="bd-pricing__card--featured">
@@ -75,7 +75,7 @@ Brasidata works with the documentation engineering teams already produce. The go
       <li>On-demand processing</li>
       <li>You remain responsible for validating the result</li>
     </ul>
-    <div class="bd-pricing__cta"><a href="contact.md" class="md-button md-button--primary" data-umami-event="doc-online-ai-en">Use it online</a></div>
+    <div class="bd-pricing__cta"><a href="../contact/" class="md-button md-button--primary" data-umami-event="doc-online-ai-en">Use it online</a></div>
   </li>
 
   <li>
@@ -87,7 +87,7 @@ Brasidata works with the documentation engineering teams already produce. The go
       <li>Joint definition of classification and metadata</li>
       <li>Technical review and Brasidata support</li>
     </ul>
-    <div class="bd-pricing__cta"><a href="contact.md" class="md-button md-button--primary" data-umami-event="doc-together-en">Work together</a></div>
+    <div class="bd-pricing__cta"><a href="../contact/" class="md-button md-button--primary" data-umami-event="doc-together-en">Work together</a></div>
   </li>
 
   <li>
@@ -99,7 +99,7 @@ Brasidata works with the documentation engineering teams already produce. The go
       <li>Classification, registration and review</li>
       <li>Delivery adapted to the client's processes and systems</li>
     </ul>
-    <div class="bd-pricing__cta"><a href="contact.md" class="md-button md-button--primary" data-umami-event="doc-managed-en">Request a proposal</a></div>
+    <div class="bd-pricing__cta"><a href="../contact/" class="md-button md-button--primary" data-umami-event="doc-managed-en">Request a proposal</a></div>
   </li>
 </ul>
 </div>
@@ -118,7 +118,7 @@ Brasidata can work with the collection where it already exists and deliver resul
 
 ## Start with the level of involvement that makes sense.
 
-<a href="infobim.md" class="md-button md-button--primary" data-umami-event="doc-bottom-infobim-en">Start with InfoBIM</a>
-<a href="contact.md" class="md-button" data-umami-event="doc-bottom-contact-en">Discuss your document collection</a>
+<a href="../infobim/" class="md-button md-button--primary" data-umami-event="doc-bottom-infobim-en">Start with InfoBIM</a>
+<a href="../contact/" class="md-button" data-umami-event="doc-bottom-contact-en">Discuss your document collection</a>
 
 </div>
